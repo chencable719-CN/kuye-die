@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="ex4bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af"/>
+      <stop offset="100%" style="stop-color:#3730a3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#ex4bg)"/>
+  <rect x="50" y="50" width="700" height="80" rx="8" fill="rgba(255,255,255,0.1)"/>
+  <text x="80" y="100" fill="white" font-family="Arial" font-size="32" font-weight="bold">市场营销策略分析</text>
+  <rect x="50" y="150" width="340" height="200" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <text x="70" y="190" fill="#60a5fa" font-family="Arial" font-size="18">市场分析</text>
+  <rect x="70" y="210" width="300" height="120" rx="4" fill="rgba(96,165,250,0.1)"/>
+  <rect x="90" y="240" width="40" height="70" rx="2" fill="#60a5fa"/>
+  <rect x="150" y="260" width="40" height="50" rx="2" fill="#34d399"/>
+  <rect x="210" y="250" width="40" height="60" rx="2" fill="#fbbf24"/>
+  <rect x="270" y="280" width="40" height="30" rx="2" fill="#f472b6"/>
+  <rect x="410" y="150" width="340" height="200" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <text x="430" y="190" fill="#34d399" font-family="Arial" font-size="18">竞品研究</text>
+  <circle cx="580" cy="280" r="70" fill="rgba(52,211,153,0.2)"/>
+  <circle cx="580" cy="280" r="50" fill="rgba(52,211,153,0.3)"/>
+  <circle cx="580" cy="280" r="30" fill="#34d399"/>
+  <text x="580" y="288" fill="white" font-family="Arial" font-size="14" text-anchor="middle">我们</text>
+  <rect x="50" y="370" width="340" height="180" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <text x="70" y="410" fill="#fbbf24" font-family="Arial" font-size="18">营销方案</text>
+  <rect x="70" y="440" width="140" height="80" rx="8" fill="rgba(251,191,36,0.2)"/>
+  <text x="140" y="490" fill="white" font-family="Arial" font-size="14" text-anchor="middle">线上推广</text>
+  <rect x="230" y="440" width="140" height="80" rx="8" fill="rgba(251,191,36,0.15)"/>
+  <text x="300" y="490" fill="white" font-family="Arial" font-size="14" text-anchor="middle">线下活动</text>
+  <rect x="410" y="370" width="340" height="180" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <text x="430" y="410" fill="#f472b6" font-family="Arial" font-size="18">预算规划</text>
+  <rect x="430" y="440" width="280" height="80" rx="8" fill="rgba(244,114,182,0.2)"/>
+  <text x="570" y="490" fill="white" font-family="Arial" font-size="16" text-anchor="middle">总预算: ¥500,000</text>
+</svg>

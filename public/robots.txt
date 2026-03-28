@@ -1,0 +1,12 @@
+# 枯叶蝶 KuyeDie PPT
+# https://kuyedie.com
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://kuyedie.com/sitemap.xml
+
+# 禁止访问的路径
+Disallow: /api/
+Disallow: /_next/

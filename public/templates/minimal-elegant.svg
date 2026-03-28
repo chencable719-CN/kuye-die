@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <rect x="40" y="40" width="720" height="1" fill="#d1d5db"/>
+  <text x="400" y="35" fill="#111827" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">极简优雅 Minimal Elegant</text>
+  <rect x="40" y="120" width="720" height="280" fill="white"/>
+  <rect x="40" y="120" width="2" height="280" fill="#6366f1"/>
+  <text x="70" y="170" fill="#111827" font-family="Arial" font-size="48" font-weight="300">简约之美</text>
+  <text x="70" y="200" fill="#6b7280" font-family="Arial" font-size="16">The Beauty of Simplicity</text>
+  <rect x="70" y="240" width="400" height="1" fill="#e5e7eb"/>
+  <text x="70" y="280" fill="#6b7280" font-family="Arial" font-size="14">极简设计，留白艺术，高端质感</text>
+  <rect x="70" y="320" width="120" height="40" rx="20" fill="#6366f1"/>
+  <text x="130" y="346" fill="white" font-family="Arial" font-size="14" text-anchor="middle">了解更多</text>
+  <circle cx="650" cy="260" r="100" fill="#f3f4f6"/>
+  <circle cx="650" cy="260" r="80" fill="#e5e7eb"/>
+  <circle cx="650" cy="260" r="60" fill="#d1d5db"/>
+</svg>
